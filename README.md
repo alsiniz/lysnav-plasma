@@ -61,7 +61,7 @@ Move the colour wheel to preview changes immediately on your approved RGB lights
 A hover reveals room climate readings. Scroll over the tray icon to change brightness, middle-click to toggle your selected approved lights, or right-click for native Plasma actions.
 
 <p align="center">
-  <img src="docs/screenshots/lysnav-taskbar.gif" alt="Lysnav Plasma tray demo: middle-click toggles approved lights on and off, and hovering reveals room temperature and humidity" width="800">
+  <img src="docs/screenshots/lysnav-taskbar-brand-corrected-v3.gif" alt="Lysnav Plasma tray demo: middle-click toggles approved lights on and off, and hovering reveals room temperature and humidity" width="800">
 </p>
 
 <p align="center"><sub>Middle-click to toggle the selected approved lights on or off; hover to view room temperature and humidity.</sub></p>
