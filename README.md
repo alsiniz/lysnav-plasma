@@ -15,7 +15,7 @@ Control your lights from the desktop or system tray, see room temperature and hu
 
 > **Lysnav v1.1.0 is available as a Linux x86_64 AppImage.** This version adds a warm-to-cool slider gradient, room colour mode indicators and smoother colour wheel edges. The Flatpak is still undergoing runtime testing.
 
-App screenshots use sample rooms and devices.
+Static app screenshots use sample rooms and devices.
 
 <p align="center">
   <img src="docs/screenshots/main-window.png?v=1.1.0" alt="Lysnav for KDE Plasma's main window showing approved room and individual light controls" width="900">
@@ -60,11 +60,11 @@ Move the colour wheel to preview changes immediately on your approved RGB lights
 
 A hover reveals room climate readings. Scroll over the tray icon to change brightness, middle-click to toggle your selected approved lights, or right-click for native Plasma actions.
 
-These two tray screenshots show the pre-rebrand release.
+<p align="center">
+  <img src="docs/screenshots/lysnav-taskbar.gif" alt="Lysnav Plasma tray demo: middle-click toggles approved lights on and off, and hovering reveals room temperature and humidity" width="800">
+</p>
 
-| Climate readings on hover | Native Plasma tray menu |
-| :---: | :---: |
-| <img src="docs/screenshots/tray-tooltip.png" alt="KDE Plasma tray tooltip showing temperature, humidity and shortcuts" width="395"> | <img src="docs/screenshots/tray-menu.png" alt="Native KDE Plasma tray context menu" width="261"> |
+<p align="center"><sub>Middle-click to toggle the selected approved lights on or off; hover to view room temperature and humidity.</sub></p>
 
 ## Requirements
 
